@@ -10,3 +10,6 @@ sudo apt-get install -y nodejs
 
 sudo npm i -g express-generator
 ```
+
+## DB 설정
+http://blog.saltfactory.net/how-to-start-mysql-on-aws/
