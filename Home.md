@@ -11,8 +11,8 @@ sudo apt-get install -y nodejs
 sudo npm i -g express-generator
 ```
 
-## DB 설정
-http://blog.saltfactory.net/how-to-start-mysql-on-aws/
-
 ## AWS 용어들 참고자료
 - https://kimdoky.github.io/deploy/2017/05/14/AWS-default-vpc.html 
+
+## DB 설정 (AWS 용어 숙지)
+- http://blog.saltfactory.net/how-to-start-mysql-on-aws/
