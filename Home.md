@@ -4,7 +4,7 @@ Welcome to the paperian wiki!
 paperian의 개발/기술에 관한 모든 것을 문서화 하고 공유합니다.
 
 ## 환경
-- ubuntu:18.04
+- ubuntu:18.04, aws ec2
 
 ## 설치한 것들
 ```
