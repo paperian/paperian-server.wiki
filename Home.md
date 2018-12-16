@@ -3,10 +3,13 @@ Welcome to the paperian wiki!
 ## wiki 에선...
 paperian의 개발/기술에 관한 모든 것을 문서화 하고 공유합니다.
 
+## 개발 참여
+- pavlov's dog에게 연락 
+
 ## 환경
 - ubuntu:18.04, aws ec2
 
-## 설치한 것들
+## 설치한 것들(일단 메모)
 ```
 curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt-get install -y nodejs
