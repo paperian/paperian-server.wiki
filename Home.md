@@ -13,7 +13,8 @@ sudo npm i -g express-generator
 sudo npm i sequelize-cli
 ```
 
-## AWS 용어들 참고자료(Virtual Private Cloud, Subnet, Gateway, DHCP, CIDR)
+## AWS에서 DB를 생성 하고 이해하기 위한 선행 지식
+- (Virtual Private Cloud, Subnet, Gateway, DHCP, CIDR)
 - https://kimdoky.github.io/deploy/2017/05/14/AWS-default-vpc.html 
 
 ## DB 설정 (AWS 용어 숙지)
