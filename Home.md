@@ -4,7 +4,7 @@ Welcome to the paperian wiki!
 paperian의 개발/기술에 관한 모든 것을 문서화 하고 공유합니다.
 
 ## 개발 참여
-- pavlov's dog에게 연락 
+- pavlov's dog에게 연락 (혹은 ranspirit에게 트렐로 초대 간곡히 부탁)
 
 ## 환경
 - ubuntu:18.04, aws ec2
