@@ -9,10 +9,15 @@ curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
 sudo npm i -g express-generator
+
+sudo npm i sequelize-cli
 ```
 
-## AWS 용어들 참고자료
+## AWS 용어들 참고자료(Virtual Private Cloud, Subnet, Gateway, DHCP, CIDR)
 - https://kimdoky.github.io/deploy/2017/05/14/AWS-default-vpc.html 
 
 ## DB 설정 (AWS 용어 숙지)
 - http://blog.saltfactory.net/how-to-start-mysql-on-aws/
+
+## node Sequelize 사용법
+- [작성중](#)
