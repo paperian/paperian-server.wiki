@@ -1,5 +1,8 @@
 Welcome to the paperian wiki!
 
+## wiki 에선...
+paperian의 개발/기술에 관한 모든 것을 문서화 하고 공유합니다.
+
 ## 환경
 - ubuntu:18.04
 
