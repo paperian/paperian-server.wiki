@@ -28,3 +28,9 @@ sudo npm i sequelize-cli
 
 ## node Sequelize 사용법
 - [작성중](#)
+
+## S3 설정
+- [참고자료](https://victorydntmd.tistory.com/70)
+- 버킷 생성 (권장사항 모두 False)
+- AWS Access / Secret Key 생성
+- express multer-s3로 업로드
