@@ -32,7 +32,7 @@ sudo npm i sequelize-cli
 
 ## node Sequelize 사용법
 - [공홈문서](http://docs.sequelizejs.com/manual/tutorial/migrations.html)
-    - [queryInterface 문서]("http://docs.sequelizejs.com/class/lib/query-interface.js~QueryInterface.html")
+    - http://docs.sequelizejs.com/class/lib/query-interface.js~QueryInterface.html
     - [migration](https://sequelize.readthedocs.io/en/latest/docs/migrations/
     - [datatype](http://docs.sequelizejs.com/manual/tutorial/models-definition.html)
     - [association](http://docs.sequelizejs.com/class/lib/associations/base.js~Association.html)
