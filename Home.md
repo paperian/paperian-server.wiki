@@ -36,6 +36,7 @@ sudo npm i sequelize-cli
   (제대로 아는 사람이 하나도 없는 듯)
     - 해당 내용을 다룬 외국 블로그를 찾음 [링크](https://medium.com/@andrewoons/how-to-define-sequelize-associations-using-migrations-de4333bf75a7)
     - 여기가 짱
+- [필독-migrations-model은 직접 수정해서 싱크 맞춰야함](https://stackoverflow.com/questions/21105748/sequelize-js-how-to-use-migrations-and-sync)
 - [튜토리얼 블로그 1](http://webframeworks.kr/tutorials/expressjs/expressjs_orm_one/)
 - [튜토리얼 블로그 2](https://hyunseob.github.io/2016/03/27/usage-of-sequelize-js/)
 - [마이그레이션](http://blog.jeonghwan.net/sequelize-migration/)
