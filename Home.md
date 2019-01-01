@@ -32,6 +32,7 @@ sudo npm i sequelize-cli
 
 ## node Sequelize 사용법
 - [작성중](#)
+- [튜토리얼 블로그](https://hyunseob.github.io/2016/03/27/usage-of-sequelize-js/)
 
 ## S3 설정
 - [참고자료](https://victorydntmd.tistory.com/70)
