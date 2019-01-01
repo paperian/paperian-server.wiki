@@ -32,8 +32,8 @@ sudo npm i sequelize-cli
 
 ## node Sequelize 사용법
 - [공홈문서](http://docs.sequelizejs.com/manual/tutorial/migrations.html)
-    - http://docs.sequelizejs.com/class/lib/query-interface.js~QueryInterface.html
-    - [migration](https://sequelize.readthedocs.io/en/latest/docs/migrations/
+    - [queryInterface](http://docs.sequelizejs.com/class/lib/query-interface.js~QueryInterface.html)
+    - [migration](https://sequelize.readthedocs.io/en/latest/docs/migrations/)
     - [datatype](http://docs.sequelizejs.com/manual/tutorial/models-definition.html)
     - [association](http://docs.sequelizejs.com/class/lib/associations/base.js~Association.html)
 - 한국 블로그엔 하나 같이 마이그레이션 및 association을 제대로 다룬 곳이 단 한 군데도 없어서  
