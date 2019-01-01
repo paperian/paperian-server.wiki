@@ -31,7 +31,7 @@ sudo npm i sequelize-cli
 - http://blog.saltfactory.net/how-to-start-mysql-on-aws/
 
 ## node Sequelize 사용법
-- [작성중](#)
+- [공홈문서](http://docs.sequelizejs.com/manual/tutorial/migrations.html)
 - [튜토리얼 블로그 1](http://webframeworks.kr/tutorials/expressjs/expressjs_orm_one/)
 - [튜토리얼 블로그 2](https://hyunseob.github.io/2016/03/27/usage-of-sequelize-js/)
 - [마이그레이션](http://blog.jeonghwan.net/sequelize-migration/)
