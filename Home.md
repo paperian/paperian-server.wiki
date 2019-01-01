@@ -34,6 +34,7 @@ sudo npm i sequelize-cli
 - [작성중](#)
 - [튜토리얼 블로그 1](http://webframeworks.kr/tutorials/expressjs/expressjs_orm_one/)
 - [튜토리얼 블로그 2](https://hyunseob.github.io/2016/03/27/usage-of-sequelize-js/)
+- [마이그레이션](http://blog.jeonghwan.net/sequelize-migration/)
 
 ## S3 설정
 - [참고자료](https://victorydntmd.tistory.com/70)
