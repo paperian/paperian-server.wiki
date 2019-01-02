@@ -48,7 +48,7 @@ sudo npm i sequelize-cli
     - https://github.com/wonism/TIL/tree/master/back-end/nodejs/sequelize-cli-example
     - https://victorydntmd.tistory.com/27
     - https://jongmin92.github.io/2017/04/08/Node/sequelize/
-
+- [마이그레이션 환경에서 paranoid 추가](https://stackoverflow.com/questions/27292521/sequalizejs-adding-paranoid-configuration-to-an-existing-table)
 
 ## S3 설정
 - [참고자료](https://victorydntmd.tistory.com/70)
