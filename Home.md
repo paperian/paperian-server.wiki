@@ -15,6 +15,7 @@ curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt-get install -y nodejs
 sudo npm i -g express-generator
 sudo npm i -g sequelize-cli
+(sequelize init)
 
 npm i -g nodemon
 npm i -D nodemon (서버 코드에 수정사항 생길 때 자동 재시작 해주는 모듈, 개발용) 
