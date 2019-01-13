@@ -9,14 +9,15 @@ paperian의 개발/기술에 관한 모든 것을 문서화 하고 공유합니�
 ## 환경
 - ubuntu:18.04, aws ec2
 
-## 설치한 것들(일단 메모)
+## global or devOnly 설치한 것들
 ```
 curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt-get install -y nodejs
-
 sudo npm i -g express-generator
+sudo npm i -g sequelize-cli
 
-sudo npm i sequelize-cli
+npm i -g nodemon
+npm i -D nodemon (서버 코드에 수정사항 생길 때 자동 재시작 해주는 모듈, 개발용) 
 ```
 
 ## 개발시 꼭 알아야 하는 것
